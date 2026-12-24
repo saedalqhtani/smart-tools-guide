@@ -40,3 +40,11 @@ tr:nth-child(even) td{background:#fafbfc}
 hr{border:none;border-top:1px solid var(--border);margin:24px 0}
 .site-footer{background:var(--card);border-top:1px solid var(--border);margin-top:40px;padding:18px 0;color:var(--muted);font-size:.9rem;text-align:center}
 @media (max-width:600px){.article{padding:14px}.hero h1{font-size:1.7rem}}
+
+.resource-box{margin:24px 0;padding:18px 20px;background:#f8fafc;border:1px solid var(--border);border-inline-start:4px solid var(--brand);border-radius:10px}
+.resource-box h2,.resource-box h3{margin-top:0;border:none;padding-bottom:0}
+.resource-box p:last-child{margin-bottom:0}
+.resource-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn-quiet{display:inline-block;border:1px solid var(--brand);border-radius:8px;padding:7px 14px;text-decoration:none;font-weight:600;background:var(--card)}
+.btn-quiet.primary{background:var(--brand);color:#fff}
+.resource-card{border-inline-start:4px solid var(--brand)}
